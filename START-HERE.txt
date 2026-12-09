@@ -1,0 +1,13 @@
+Typing Jungle — corrected double-click package
+
+1. Right-click the ZIP and select Extract All.
+2. Open the extracted folder and double-click index.html (Windows may show it as index).
+3. The redesigned Typing Jungle homepage opens. Get started opens your typing lessons.
+
+Keep every file and the assets folder together. No installation or internet is needed
+for the homepage and typing lessons. Optional Google Drive sync still requires internet
+and your own configured Google Client ID; it is not verified in this package.
+
+To retain existing local progress, back up your old folder and place these files in
+that same offline-app folder, replacing its files. Progress belongs to your browser;
+moving the course to a different folder or using another browser may use new storage.

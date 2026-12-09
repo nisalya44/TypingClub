@@ -1,0 +1,11 @@
+{
+  "name": "Typing Trail",
+  "short_name": "Typing Trail",
+  "description": "Offline touch-typing practice with Google Drive sync",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e4efe0",
+  "theme_color": "#1d4d3a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
