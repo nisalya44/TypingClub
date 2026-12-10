@@ -1,13 +1,14 @@
-Typing Jungle — corrected double-click package
+TypingClubFinal
 
-1. Right-click the ZIP and select Extract All.
-2. Open the extracted folder and double-click index.html (Windows may show it as index).
-3. The redesigned Typing Jungle homepage opens. Get started opens your typing lessons.
+1. Extract this ZIP completely.
+2. Open homepage.html in Chrome, Edge, or Firefox.
+3. Click Get started to open the typing lessons.
 
-Keep every file and the assets folder together. No installation or internet is needed
-for the homepage and typing lessons. Optional Google Drive sync still requires internet
-and your own configured Google Client ID; it is not verified in this package.
+All 52 supplied backgrounds (1296 x 1080), homepage images, and fonts are included locally.
+The Basic background selector previews changes; Select applies them and Cancel discards them.
+No Pro or Achievements tabs were added to the background selector.
 
-To retain existing local progress, back up your old folder and place these files in
-that same offline-app folder, replacing its files. Progress belongs to your browser;
-moving the course to a different folder or using another browser may use new storage.
+Lessons, statistics, playback, and device progress retain the supplied application implementation.
+Progress stays in the same browser on the same device; previous progress is not included in this ZIP.
+Google sign-in and Drive sync require internet access, an authorized Google OAuth client, and a hosted origin; they are not verified for this export.
+For hosting, upload all files together and use homepage.html as the start page.
